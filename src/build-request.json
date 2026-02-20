@@ -1,0 +1,77 @@
+{
+  "kind": "build_request",
+  "title": "Add dedicated search button and three-dot menu to header",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "text": "Add a dedicated search button in the header that appears next to the search input field at the top of the page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Yes and a specific search button at the top"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A search button is visible next to the search input in the Header component",
+        "The search button triggers the search functionality when clicked",
+        "The button has appropriate styling consistent with the warm terracotta/gold theme"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Add a three-dot menu icon on the right side of the header while keeping the main navigation and content aligned to the left",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "3 dots on the right keep it at the left"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A three-dot menu icon (⋮ or ⋯) appears on the right side of the header",
+        "The main navigation, search, and other header elements remain left-aligned",
+        "The layout uses flexbox or similar to maintain left alignment for primary content with the three-dot menu positioned at the far right",
+        "The three-dot menu is visually distinct and clickable"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Update all product price displays throughout the application to show Indian Rupees (₹) instead of USD ($)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-price-request"
+        ],
+        "quotes": [
+          "Price in Indian rupees"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All product prices display with ₹ symbol instead of $",
+        "Price formatting includes the rupee symbol in ProductCard, ProductDetail, CartPage, and any other price display locations",
+        "The currency symbol appears consistently before or after the price value across all pages"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the immutable frontend paths: useInternetIdentity.ts, useInternetIdentity.tsx, useActor.ts, main.tsx, and components/ui/*",
+    "Maintain the existing warm terracotta, gold, and cream color palette",
+    "Keep the existing Header component structure and functionality intact while adding the new elements"
+  ],
+  "nonGoals": [
+    "Implementing the three-dot menu dropdown functionality or menu items",
+    "Adding backend currency conversion logic",
+    "Changing the backend price storage format",
+    "Modifying the shopping cart or checkout flow beyond price display"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

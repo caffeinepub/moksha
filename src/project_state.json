@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "E-commerce website for jewelry/necklaces with custom color theme, named Moksha",
+  "architectural_notes": [
+    "E-commerce website with product catalog for jewelry",
+    "Custom color scheme to differentiate from reference site",
+    "Admin panel needed for product catalog management",
+    "Currency format: Indian Rupees (₹)",
+    "Shopping cart and checkout system required"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-product-catalog-page-displaying-jewelry-items-in-a-grid-layout-with-product-cards-showing-images-titles-and-prices",
+      "title": "Create a product catalog page displaying jewelry items in a grid layout with product cards showing images, titles, and prices",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-product-filtering-and-sorting-functionality-for-the-jewelry-catalog",
+      "title": "Implement product filtering and sorting functionality for the jewelry catalog",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-individual-product-detail-pages-with-full-descriptions-multiple-images-and-add-to-cart-functionality",
+      "title": "Create individual product detail pages with full descriptions, multiple images, and add-to-cart functionality",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-shopping-cart-system-with-add-remove-and-quantity-adjustment-features",
+      "title": "Implement a shopping cart system with add, remove, and quantity adjustment features",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-the-website-with-a-warm-earthy-color-palette-featuring-terracotta-gold-and-cream-tones-that-complement-jewelry-products",
+      "title": "Design the website with a warm, earthy color palette featuring terracotta, gold, and cream tones that complement jewelry products",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-navigation-header-with-the-moksha-brand-name-category-menu-search-functionality-and-cart-icon",
+      "title": "Create a navigation header with the Moksha brand name, category menu, search functionality, and cart icon",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-pagination-for-the-product-catalog-to-handle-multiple-pages-of-jewelry-items",
+      "title": "Implement pagination for the product catalog to handle multiple pages of jewelry items",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-authentication-flow-that-restricts-access-to-the-admin-panel-to-users-with-admin-privileges-displaying-an-access-denied-message-for-non-admin-users",
+      "title": "Create an admin authentication flow that restricts access to the admin panel to users with admin privileges, displaying an access denied message for non-admin users",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-interface-with-a-form-to-add-new-jewelry-products-including-fields-for-product-name-price-description-category-selection-and-image-upload-capability",
+      "title": "Create an admin interface with a form to add new jewelry products including fields for product name, price, description, category selection, and image upload capability",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-product-editing-functionality-in-the-admin-panel-allowing-admins-to-modify-existing-product-details-including-name-price-description-category-and-replace-product-images",
+      "title": "Implement product editing functionality in the admin panel allowing admins to modify existing product details including name, price, description, category, and replace product images",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-product-deletion-functionality-in-the-admin-panel-with-confirmation-dialog-to-prevent-accidental-deletions",
+      "title": "Add product deletion functionality in the admin panel with confirmation dialog to prevent accidental deletions",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-all-existing-products-in-the-admin-panel-in-a-grid-layout-with-product-images-names-prices-and-action-buttons-for-edit-and-delete-operations",
+      "title": "Display all existing products in the admin panel in a grid layout with product images, names, prices, and action buttons for edit and delete operations",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-dedicated-search-button-in-the-header-that-appears-next-to-the-search-input-field-at-the-top-of-the-page",
+      "title": "Add a dedicated search button in the header that appears next to the search input field at the top of the page",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-three-dot-menu-icon-on-the-right-side-of-the-header-while-keeping-the-main-navigation-and-content-aligned-to-the-left",
+      "title": "Add a three-dot menu icon on the right side of the header while keeping the main navigation and content aligned to the left",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-product-price-displays-throughout-the-application-to-show-indian-rupees-instead-of-usd",
+      "title": "Update all product price displays throughout the application to show Indian Rupees (₹) instead of USD ($)",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create e-commerce website layout inspired by reference site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement custom color theme different from reference",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Product display for jewelry/necklaces",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Build admin panel for product management with add/edit/delete functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Change price display to Indian Rupees (₹)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add shopping cart/checkout functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add specific search button at the top of the page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add 3-dot menu on the right side while keeping main content on the left",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Moksha",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

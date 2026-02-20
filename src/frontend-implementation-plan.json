@@ -1,0 +1,66 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add dedicated search button and three-dot menu to header",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "summary": "Add a dedicated search button in the header next to the search input field",
+      "acceptanceCriteria": [
+        "A search button is visible next to the search input in the Header component",
+        "The search button triggers the search functionality when clicked",
+        "The button has appropriate styling consistent with the warm terracotta/gold theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Add a search button next to the search input field. Place the button immediately after the search input using flexbox layout. Style the button using the warm terracotta/gold theme colors (bg-primary, hover:bg-primary/90) to match the existing design. Wire the button's onClick handler to trigger the existing search functionality by calling the onSearch handler with the current search query value. Ensure the button includes an appropriate search icon (use Lucide React's Search icon) and maintains consistency with other header buttons."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Add a three-dot menu icon on the right side of the header while keeping main navigation left-aligned",
+      "acceptanceCriteria": [
+        "A three-dot menu icon (⋮ or ⋯) appears on the right side of the header",
+        "The main navigation, search, and other header elements remain left-aligned",
+        "The layout uses flexbox or similar to maintain left alignment for primary content with the three-dot menu positioned at the far right",
+        "The three-dot menu is visually distinct and clickable"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Add a three-dot menu button positioned at the far right of the header. Update the header's main flex container to use justify-between so that existing elements (logo, navigation, search) stay left-aligned while the new three-dot menu anchors to the right. Use the MoreVertical icon from Lucide React for the three-dot menu (⋮). Style the button consistently with other header icons using rounded hover effects and the terracotta/gold color scheme. Add an onClick handler that logs a placeholder action (since menu functionality is a non-goal). Ensure the button is visually distinct and clearly clickable with appropriate hover states."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Update all product price displays to show Indian Rupees (₹) instead of USD ($)",
+      "acceptanceCriteria": [
+        "All product prices display with ₹ symbol instead of $",
+        "Price formatting includes the rupee symbol in ProductCard, ProductDetail, CartPage, and any other price display locations",
+        "The currency symbol appears consistently before or after the price value across all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Replace the USD dollar sign ($) with the Indian Rupee symbol (₹) in the price display. Update the price formatting to show ₹ before the numeric value (e.g., ₹2999 instead of $2999). Ensure the formatting maintains the existing styling and layout of the price element."
+        },
+        {
+          "path": "frontend/src/pages/ProductDetail.tsx",
+          "operation": "modify",
+          "description": "Replace the USD dollar sign ($) with the Indian Rupee symbol (₹) in the product detail page price display. Update the price formatting to show ₹ before the numeric value, maintaining consistency with ProductCard. Ensure the price element retains its existing styling and prominence in the product details section."
+        },
+        {
+          "path": "frontend/src/pages/CartPage.tsx",
+          "operation": "modify",
+          "description": "Replace all USD dollar signs ($) with the Indian Rupee symbol (₹) throughout the cart page, including individual item prices, subtotal, and any other price displays. Update all price formatting to consistently show ₹ before numeric values. Ensure the order summary section and cart item price displays maintain their existing layout and styling while using the new currency symbol."
+        }
+      ]
+    }
+  ]
+}
